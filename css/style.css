@@ -8,3 +8,166 @@ a{
     color: black; /* altera a cor de todos os links das páginas */
 }
 
+/*=================================================================
+                              Header
+=================================================================*/
+
+header {
+  padding: 3vw 10vw 3vw 10vw;
+  
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+header nav ul {
+  display: flex;
+}
+
+header nav ul li {
+  margin: 0px 16px;
+}
+
+header nav ul li.atual a {
+  color: #FB2E86;
+}
+
+/*=================================================================
+                              Banner
+=================================================================*/
+
+section.banner {
+  display: flex;
+  background-color: #F2F0FF;
+  padding: 3vw 10vw 3vw 10vw;
+}
+
+section.banner div p.destaque {
+  color: #FB2E86;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+section.banner div h2 {
+  font-weight: bold;
+  font-size: 2.7rem;
+}
+
+section.banner div p {
+  color: #8a8fb9;
+  font-size: 0.9rem;
+}
+
+section.banner div p button {
+  background-color: #FB2E86;
+  color: #FFFFFF;
+  font-weight: bold;
+  padding: 10px 20px 10px 20px;
+  border-radius: 1px;
+}
+
+section.banner div.imagem {
+  width: 50%;
+  margin: 0 0 0 20%;
+}
+
+/*=================================================================
+                              Produtos
+=================================================================*/
+
+section.products {
+  padding: 3vw 10vw;
+}
+
+section.products h2 {
+  text-align: center;
+  font-size: 2.7rem;
+  color: #1a0b5b;
+  font-weight: bolder;
+}
+
+section.products ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+section.products ul li {
+  width: 30%;
+}
+
+section.products ul li p {
+    background-color: #F7F7F7;
+    text-align: center;
+}
+
+/*=================================================================
+                              Invite
+=================================================================*/
+
+
+section.invite{
+  padding: 7vw 30vw;
+  background-image: url(../src/images/back-section-update.png);
+  text-align: center;
+  background-position: center;
+}
+
+section.invite h2{
+  color: #151875;
+  font-weight: bold;
+  font-size: 1.8rem;
+  margin: 0 5rem 1vw 0;
+}
+
+section.invite p button{
+  background-color: #FB2E86;
+  color: white;
+  padding: 12px 20px 12px 20px;
+  border-radius: 1px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 0 0 3rem 0;
+}
+
+/*=================================================================
+                              Footer
+=================================================================*/
+
+footer{
+  display: flex;
+  justify-content: space-between;
+  padding: 3vw 10vw;
+  background-color: #EEEFFB;
+}
+
+footer div h2{
+  font-weight: bold;
+  font-size: 1.8rem;  
+}
+
+footer div p{
+  padding: 10px;
+  color: #8A8FB9;
+}
+
+footer div h3{
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+footer div ul li{
+  margin: 2vw 0 2vw 0;
+}
+
+footer div ul li a{
+    color: #8A8FB9;
+}
